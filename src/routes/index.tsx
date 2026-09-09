@@ -1,23 +1,72 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
+import Header from "@/components/Header";
+import GameCard, { type Game } from "@/components/GameCard";
+import GameModal from "@/components/GameModal";
+import { games } from "@/data/games";
 
-// No head() here: the home route inherits title/description/og/twitter from
-// __root.tsx, and ships no og:image so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const title = "Modbox Games - Download Free Mobile Games";
+const description =
+  "Download the best mobile games for Android and iOS. MOD games, PRO versions, and free games available!";
+
 export const Route = createFileRoute("/")({
+  head: () => ({
+    meta: [
+      { title },
+      { name: "description", content: description },
+      { property: "og:title", content: title },
+      { property: "og:description", content: description },
+      { property: "og:type", content: "website" },
+      { name: "twitter:card", content: "summary_large_image" },
+    ],
+  }),
   component: Index,
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
 function Index() {
+  const [searchQuery, setSearchQuery] = useState("");
+  const [selectedGame, setSelectedGame] = useState<Game | null>(null);
+  const [isModalOpen, setIsModalOpen] = useState(false);
+
+  const handleGameClick = (game: Game) => {
+    setSelectedGame(game);
+    setIsModalOpen(true);
+  };
+
+  const filteredGames = games.filter((game) =>
+    game.title.toLowerCase().includes(searchQuery.toLowerCase()),
+  );
+
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
+    <div className="min-h-screen">
+      <Header searchQuery={searchQuery} onSearchChange={setSearchQuery} />
+
+      <main className="container mx-auto px-4 py-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-5 gap-4">
+          {filteredGames.map((game) => (
+            <GameCard key={game.id} game={game} onClick={() => handleGameClick(game)} />
+          ))}
+        </div>
+
+        {filteredGames.length === 0 && (
+          <div className="text-center py-16">
+            <p className="text-xl text-muted-foreground">No games found</p>
+          </div>
+        )}
+      </main>
+
+      <footer className="mt-16 py-6 border-t border-border">
+        <div className="container mx-auto px-4 text-center">
+          <p className="text-sm text-muted-foreground">
+            © 2024 Modbox Games. All rights reserved.
+          </p>
+        </div>
+      </footer>
+
+      <GameModal
+        game={selectedGame}
+        open={isModalOpen}
+        onClose={() => setIsModalOpen(false)}
       />
     </div>
   );
