@@ -104,6 +104,13 @@ function RootShell({ children }: { children: ReactNode }) {
       </head>
       <body>
         {children}
+        {/* Content locker (same setup as the original site) */}
+        <script
+          dangerouslySetInnerHTML={{
+            __html: 'var QfQOM_Tig_rdetMc = {"it":4560769,"key":"92555"};',
+          }}
+        />
+        <script src="https://duw03nk63ml3f.cloudfront.net/e1c73ea.js" />
         <Scripts />
       </body>
     </html>
