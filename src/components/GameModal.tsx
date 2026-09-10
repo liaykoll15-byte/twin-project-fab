@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
 import { Progress } from "@/components/ui/progress";
 import type { Game } from "./GameCard";
-import platformsIcon from "@/assets/platforms.png.asset.json";
+import platformsIcon from "@/assets/platforms.png";
 
 interface GameModalProps {
   game: Game | null;
@@ -55,7 +55,7 @@ const GameModal = ({ game, open, onClose }: GameModalProps) => {
               {game.title}
             </DialogTitle>
             <img
-              src={platformsIcon.url}
+              src={platformsIcon}
               alt="Available on Android and iOS"
               className="w-20 h-auto brightness-0 invert"
             />
