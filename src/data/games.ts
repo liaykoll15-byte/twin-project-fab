@@ -1,26 +1,26 @@
 import type { Game } from "@/components/GameCard";
-import forzaHorizon5 from "@/assets/forza-horizon-5.png.asset.json";
-import baseball from "@/assets/baseball.webp.asset.json";
-import euroTruck from "@/assets/euro-truck.jpg.asset.json";
-import gtaV from "@/assets/gta-v.png.asset.json";
-import puzzle from "@/assets/puzzle.png.asset.json";
-import assettoCorsa from "@/assets/assetto-corsa.jpeg.asset.json";
-import streetRacing from "@/assets/carx-street.jpeg.asset.json";
-import runningGame from "@/assets/running-game.png.asset.json";
-import rematch from "@/assets/rematch.jpeg.asset.json";
-import watchDogs2 from "@/assets/watch-dogs-2.jpeg.asset.json";
-import needForSpeed from "@/assets/need-for-speed.jpg.asset.json";
-import fortnite from "@/assets/fortnite.jpg.asset.json";
-import gta4 from "@/assets/gta-4.jpg.asset.json";
-import frLegends from "@/assets/fr-legends.jpeg.asset.json";
-import brutalDoom from "@/assets/brutal-doom.jpg.asset.json";
-import hollowKnight from "@/assets/hollow-knight.jpg.asset.json";
+import forzaHorizon5 from "@/assets/forza-horizon-5.png";
+import baseball from "@/assets/baseball.webp";
+import euroTruck from "@/assets/euro-truck.jpg";
+import gtaV from "@/assets/gta-v.png";
+import puzzle from "@/assets/puzzle.png";
+import assettoCorsa from "@/assets/assetto-corsa.jpeg";
+import streetRacing from "@/assets/carx-street.jpeg";
+import runningGame from "@/assets/running-game.png";
+import rematch from "@/assets/rematch.jpeg";
+import watchDogs2 from "@/assets/watch-dogs-2.jpeg";
+import needForSpeed from "@/assets/need-for-speed.jpg";
+import fortnite from "@/assets/fortnite.jpg";
+import gta4 from "@/assets/gta-4.jpg";
+import frLegends from "@/assets/fr-legends.jpeg";
+import brutalDoom from "@/assets/brutal-doom.jpg";
+import hollowKnight from "@/assets/hollow-knight.jpg";
 
 export const games: Game[] = [
   {
     id: "1",
     title: "Forza Horizon 5",
-    image: forzaHorizon5.url,
+    image: forzaHorizon5,
     badge: "Mobile",
     rating: 4.9,
     downloads: "73k",
@@ -31,7 +31,7 @@ export const games: Game[] = [
   {
     id: "2",
     title: "Baseball9",
-    image: baseball.url,
+    image: baseball,
     badge: "MOD",
     rating: 4.8,
     downloads: "42k",
@@ -42,7 +42,7 @@ export const games: Game[] = [
   {
     id: "3",
     title: "Euro Truck Simulator 2",
-    image: euroTruck.url,
+    image: euroTruck,
     badge: "PRO",
     rating: 4.7,
     downloads: "68k",
@@ -53,7 +53,7 @@ export const games: Game[] = [
   {
     id: "4",
     title: "GTA V",
-    image: gtaV.url,
+    image: gtaV,
     badge: "Mobile",
     rating: 4.9,
     downloads: "81k",
@@ -64,7 +64,7 @@ export const games: Game[] = [
   {
     id: "5",
     title: "BeamNG.drive",
-    image: puzzle.url,
+    image: puzzle,
     badge: "Mobile",
     rating: 4.5,
     downloads: "29k",
@@ -75,7 +75,7 @@ export const games: Game[] = [
   {
     id: "6",
     title: "Assetto Corsa",
-    image: assettoCorsa.url,
+    image: assettoCorsa,
     badge: "Mobile",
     rating: 4.8,
     downloads: "54k",
@@ -86,7 +86,7 @@ export const games: Game[] = [
   {
     id: "7",
     title: "CarX Street",
-    image: streetRacing.url,
+    image: streetRacing,
     badge: "Mobile",
     rating: 4.6,
     downloads: "76k",
@@ -97,7 +97,7 @@ export const games: Game[] = [
   {
     id: "8",
     title: "Speed Stars",
-    image: runningGame.url,
+    image: runningGame,
     badge: "MOD",
     rating: 4.7,
     downloads: "38k",
@@ -108,7 +108,7 @@ export const games: Game[] = [
   {
     id: "9",
     title: "Rematch",
-    image: rematch.url,
+    image: rematch,
     badge: "Mobile",
     rating: 4.8,
     downloads: "62k",
@@ -119,7 +119,7 @@ export const games: Game[] = [
   {
     id: "10",
     title: "Watch Dogs 2",
-    image: watchDogs2.url,
+    image: watchDogs2,
     badge: "Mobile",
     rating: 4.7,
     downloads: "47k",
@@ -130,7 +130,7 @@ export const games: Game[] = [
   {
     id: "11",
     title: "Need For Speed",
-    image: needForSpeed.url,
+    image: needForSpeed,
     badge: "Mobile",
     rating: 4.8,
     downloads: "85k",
@@ -141,7 +141,7 @@ export const games: Game[] = [
   {
     id: "12",
     title: "Fortnite",
-    image: fortnite.url,
+    image: fortnite,
     badge: "Mobile",
     rating: 4.7,
     downloads: "19k",
@@ -152,7 +152,7 @@ export const games: Game[] = [
   {
     id: "13",
     title: "GTA 4",
-    image: gta4.url,
+    image: gta4,
     badge: "Mobile",
     rating: 4.6,
     downloads: "56k",
@@ -163,7 +163,7 @@ export const games: Game[] = [
   {
     id: "14",
     title: "FR LEGENDS",
-    image: frLegends.url,
+    image: frLegends,
     badge: "MOD",
     rating: 4.9,
     downloads: "92k",
@@ -174,7 +174,7 @@ export const games: Game[] = [
   {
     id: "15",
     title: "Project Brutality",
-    image: brutalDoom.url,
+    image: brutalDoom,
     badge: "Mobile",
     rating: 4.9,
     downloads: "78k",
@@ -185,7 +185,7 @@ export const games: Game[] = [
   {
     id: "16",
     title: "Hollow Knight",
-    image: hollowKnight.url,
+    image: hollowKnight,
     badge: "Mobile",
     rating: 4.9,
     downloads: "88k",
