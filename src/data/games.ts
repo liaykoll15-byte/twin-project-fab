@@ -15,6 +15,7 @@ import gta4 from "@/assets/gta-4.jpg";
 import frLegends from "@/assets/fr-legends.jpeg";
 import brutalDoom from "@/assets/brutal-doom.jpg";
 import hollowKnight from "@/assets/hollow-knight.jpg";
+import brawlhalla from "@/assets/brawlhalla.jpg";
 
 export const games: Game[] = [
   {
