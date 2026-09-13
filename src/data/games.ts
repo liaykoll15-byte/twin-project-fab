@@ -194,4 +194,15 @@ export const games: Game[] = [
       "◆ Easy to install and access on Android and iOS devices.<br />◆High-quality graphics with detailed animations.<br />◆ Intuitive controls for a smooth gaming experience.<br />◆ Varied levels challenge players of all skill levels, from beginners to experts.",
     platforms: ["Android", "iOS"],
   },
+  {
+    id: "17",
+    title: "Brawlhalla Mobile",
+    image: brawlhalla,
+    badge: "MOD",
+    rating: 4.8,
+    downloads: "71k",
+    description:
+      "◆ All Legends unlocked : Choose from a growing roster of unique warriors, each with different weapons and abilities.<br />◆ Unlimited money and coins.<br />◆ Ranked 1v1s for the grinders, 2v2 for duo dynasties, free-for-alls for chaotic fun",
+    platforms: ["Android", "iOS"],
+  },
 ];
