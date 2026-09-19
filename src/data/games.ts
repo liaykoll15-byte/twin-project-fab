@@ -16,6 +16,7 @@ import frLegends from "@/assets/fr-legends.jpeg";
 import brutalDoom from "@/assets/brutal-doom.jpg";
 import hollowKnight from "@/assets/hollow-knight.jpg";
 import brawlhalla from "@/assets/brawlhalla.jpg";
+import geometryDash from "@/assets/geometry-dash.webp";
 
 export const games: Game[] = [
   {
@@ -203,6 +204,17 @@ export const games: Game[] = [
     downloads: "71k",
     description:
       "◆ All Legends unlocked : Choose from a growing roster of unique warriors, each with different weapons and abilities.<br />◆ Unlimited money and coins.<br />◆ Ranked 1v1s for the grinders, 2v2 for duo dynasties, free-for-alls for chaotic fun",
+    platforms: ["Android", "iOS"],
+  },
+  {
+    id: "18",
+    title: "Geometry Dash",
+    image: geometryDash,
+    badge: "MOD",
+    rating: 4.8,
+    downloads: "64k",
+    description:
+      "◆ Fast Rhythm Action<br />◆ Challenging Levels<br />◆ Smooth Gameplay<br />◆ All Resources Unlocked<br />◆ All Icons & Levels Unlocked",
     platforms: ["Android", "iOS"],
   },
 ];
