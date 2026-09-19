@@ -16,6 +16,7 @@ import frLegends from "@/assets/fr-legends.jpeg";
 import brutalDoom from "@/assets/brutal-doom.jpg";
 import hollowKnight from "@/assets/hollow-knight.jpg";
 import brawlhalla from "@/assets/brawlhalla.jpg";
+import geometryDash from "@/assets/geometry-dash.webp";
 
 export const games: Game[] = [
   {
