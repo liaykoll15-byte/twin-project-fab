@@ -17,6 +17,7 @@ import brutalDoom from "@/assets/brutal-doom.jpg";
 import hollowKnight from "@/assets/hollow-knight.jpg";
 import brawlhalla from "@/assets/brawlhalla.jpg";
 import geometryDash from "@/assets/geometry-dash.webp";
+import spintires from "@/assets/spintires.jpg";
 
 export const games: Game[] = [
   {
@@ -215,6 +216,17 @@ export const games: Game[] = [
     downloads: "64k",
     description:
       "◆ Fast Rhythm Action<br />◆ Challenging Levels<br />◆ Smooth Gameplay<br />◆ All Resources Unlocked<br />◆ All Icons & Levels Unlocked",
+    platforms: ["Android", "iOS"],
+  },
+  {
+    id: "19",
+    title: "Spintires Mobile",
+    image: spintires,
+    badge: "Mobile",
+    rating: 4.7,
+    downloads: "58k",
+    description:
+      "◆ Realistic Off-Road Simulation<br />◆ Ultra-Realistic Mud & Terrain Physics<br />◆ Challenging Cargo Delivery<br />◆ Vehicle & Community Mods<br />◆ Solo & 4-Player Co-op",
     platforms: ["Android", "iOS"],
   },
 ];
